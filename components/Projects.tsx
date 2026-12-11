@@ -9,13 +9,13 @@ type Filter = "all" | "ai-ml" | "fullstack" | "mobile";
 const filters: { label: string; value: Filter }[] = [
   { label: "All",        value: "all"      },
   { label: "AI / ML",   value: "ai-ml"    },
-  { label: "Full-Stack", value: "fullstack" },
+  { label: "Full Stack", value: "fullstack" },
   { label: "Mobile",     value: "mobile"   },
 ];
 
 const catLabel: Record<string, string> = {
   "ai-ml":     "AI / ML",
-  fullstack:   "Full-Stack",
+  fullstack:   "Full Stack",
   mobile:      "Mobile",
 };
 
@@ -81,9 +81,9 @@ export default function Projects() {
                 className="dev-card p-5 flex flex-col h-full group"
               >
                 {/* Top row */}
-                <div className="flex items-center justify-between mb-3">
+                <div className="flex items-start justify-between gap-3 mb-3">
                   <span
-                    className="font-mono text-xs px-2 py-0.5 rounded"
+                    className="font-mono text-xs px-2 py-0.5 rounded shrink-0 whitespace-nowrap"
                     style={{
                       background: "var(--accent-dim)",
                       color: "var(--accent)",
@@ -93,7 +93,10 @@ export default function Projects() {
                     {catLabel[project.category]}
                   </span>
                   {project.subtitle && (
-                    <span className="font-mono text-xs" style={{ color: "var(--muted)" }}>
+                    <span
+                      className="font-mono text-xs text-right leading-snug min-w-0"
+                      style={{ color: "var(--muted)" }}
+                    >
                       {project.subtitle}
                     </span>
                   )}
