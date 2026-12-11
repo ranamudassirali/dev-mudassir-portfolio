@@ -80,7 +80,7 @@ export default function Hero() {
           className="text-base md:text-lg leading-relaxed max-w-2xl mx-auto mb-10"
           style={{ color: "var(--muted)" }}
         >
-          {personal.about}
+          {personal.heroTagline}
         </motion.p>
 
         {/* Social icons */}

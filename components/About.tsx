@@ -53,18 +53,8 @@ export default function About() {
               Hi, I&apos;m{" "}
               <span style={{ color: "var(--accent)" }}>Rana Mudassir Ali</span>
             </h3>
-            <p className="leading-relaxed mb-4 text-sm" style={{ color: "var(--muted)" }}>
-              {personal.about}
-            </p>
             <p className="leading-relaxed text-sm" style={{ color: "var(--muted)" }}>
-              Currently completing my{" "}
-              <span style={{ color: "var(--text)" }}>BS in Computer Science</span> at COMSATS
-              University Islamabad, Sahiwal Campus. Recent roles include{" "}
-              <span style={{ color: "var(--text)" }}>Full Stack Engineer at SSI</span>,{" "}
-              <span style={{ color: "var(--text)" }}>AI/ML Engineer at Deep Cognitive Solutions</span>
-              , and shipping products such as{" "}
-              <span style={{ color: "var(--text)" }}>Medora Hub</span> and{" "}
-              <span style={{ color: "var(--accent)" }}>ServiceOps AI</span>.
+              {personal.about}
             </p>
           </motion.div>
 

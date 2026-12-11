@@ -10,6 +10,8 @@ export const personal = {
   resumePdf: "/Mudassir_Ali_Resume.pdf",
   about:
     "Software Engineer specializing in Full-Stack Development, AI/ML, and Agentic AI, with experience building enterprise applications, SaaS products, RAG pipelines, and intelligent automation systems. Proficient in .NET, Angular, Next.js, React, Python, and cloud technologies. Double Gold Medalist with a 4.0/4.0 CGPA and hackathon-winning experience, passionate about building scalable, secure, and AI-powered software solutions that deliver measurable business value.",
+  heroTagline:
+    "Enterprise apps, SaaS, RAG pipelines, and agentic AI — from SSI360 HRIS to production AI on .NET, Angular, and Next.js.",
   typewriterStrings: [
     "Software Engineer",
     "Full-Stack Developer",
