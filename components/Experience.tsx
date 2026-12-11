@@ -37,7 +37,7 @@ export default function Experience() {
           <div className="space-y-10">
             {experience.map((exp, i) => (
               <motion.div
-                key={i}
+                key={`${exp.company}-${exp.period}`}
                 initial={{ opacity: 0, x: -24 }}
                 animate={inView ? { opacity: 1, x: 0 } : {}}
                 transition={{ duration: 0.5, delay: 0.15 + i * 0.15 }}
@@ -97,27 +97,74 @@ export default function Experience() {
                     </div>
                   </div>
 
-                  {/* Bullets */}
-                  <ul className="mt-4 space-y-2">
-                    {exp.bullets.map((b, j) => (
-                      <li key={j} className="flex gap-2 text-sm leading-relaxed">
-                        <span className="mt-1 flex-shrink-0 font-mono" style={{ color: "var(--accent)" }}>
-                          ▸
-                        </span>
-                        <span style={{ color: "var(--muted)" }}>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  {/* Tools */}
-                  <div
-                    className="flex flex-wrap gap-2 mt-5 pt-4"
-                    style={{ borderTop: "1px solid var(--border-muted)" }}
-                  >
-                    {exp.tools.map((t) => (
-                      <span key={t} className="skill-badge">{t}</span>
-                    ))}
-                  </div>
+                  {exp.sections ? (
+                    <div className="mt-4 space-y-6">
+                      {exp.sections.map((section) => (
+                        <div key={section.title}>
+                          <h4
+                            className="text-sm font-semibold mb-0.5"
+                            style={{ color: "var(--text)" }}
+                          >
+                            {section.title}
+                          </h4>
+                          {section.subtitle && (
+                            <p
+                              className="font-mono text-xs mb-2"
+                              style={{ color: "var(--accent)" }}
+                            >
+                              {section.subtitle}
+                            </p>
+                          )}
+                          <ul className="space-y-2">
+                            {section.bullets.map((b, j) => (
+                              <li key={j} className="flex gap-2 text-sm leading-relaxed">
+                                <span
+                                  className="mt-1 flex-shrink-0 font-mono"
+                                  style={{ color: "var(--accent)" }}
+                                >
+                                  ▸
+                                </span>
+                                <span style={{ color: "var(--muted)" }}>{b}</span>
+                              </li>
+                            ))}
+                          </ul>
+                          <div className="flex flex-wrap gap-2 mt-3">
+                            {section.tools.map((t) => (
+                              <span key={t} className="skill-badge">
+                                {t}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <>
+                      <ul className="mt-4 space-y-2">
+                        {(exp.bullets ?? []).map((b, j) => (
+                          <li key={j} className="flex gap-2 text-sm leading-relaxed">
+                            <span
+                              className="mt-1 flex-shrink-0 font-mono"
+                              style={{ color: "var(--accent)" }}
+                            >
+                              ▸
+                            </span>
+                            <span style={{ color: "var(--muted)" }}>{b}</span>
+                          </li>
+                        ))}
+                      </ul>
+                      <div
+                        className="flex flex-wrap gap-2 mt-5 pt-4"
+                        style={{ borderTop: "1px solid var(--border-muted)" }}
+                      >
+                        {(exp.tools ?? []).map((t) => (
+                          <span key={t} className="skill-badge">
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    </>
+                  )}
                 </div>
               </motion.div>
             ))}

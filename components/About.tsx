@@ -7,7 +7,7 @@ import { FiCode, FiBriefcase, FiAward, FiCpu } from "react-icons/fi";
 const stats = [
   { icon: FiAward,    value: "4.0",  label: "CGPA / 4.0",         sub: "BS Computer Science"       },
   { icon: FiCpu,      value: "6+",   label: "AI/ML Projects",      sub: "RAG, Agentic, LLMOps"      },
-  { icon: FiBriefcase,value: "2",    label: "Work Experiences",    sub: "Internship + Own Product"  },
+  { icon: FiBriefcase,value: "3",    label: "Work Experiences",    sub: "SSI · DCS · Medora Hub"    },
   { icon: FiCode,     value: "11+",  label: "Projects Shipped",    sub: "AI, Web & Mobile"          },
 ];
 
