@@ -6,9 +6,9 @@ import { FiCode, FiBriefcase, FiAward, FiCpu } from "react-icons/fi";
 
 const stats = [
   { icon: FiAward,    value: "4.0",  label: "CGPA / 4.0",         sub: "BS Computer Science"       },
-  { icon: FiCpu,      value: "5+",   label: "AI/ML Projects",      sub: "RAG, Agentic, LLMOps"      },
+  { icon: FiCpu,      value: "6+",   label: "AI/ML Projects",      sub: "RAG, Agentic, LLMOps"      },
   { icon: FiBriefcase,value: "2",    label: "Work Experiences",    sub: "Internship + Own Product"  },
-  { icon: FiCode,     value: "8+",   label: "Projects Shipped",    sub: "AI, Web & Mobile"          },
+  { icon: FiCode,     value: "11+",  label: "Projects Shipped",    sub: "AI, Web & Mobile"          },
 ];
 
 export default function About() {
@@ -59,11 +59,12 @@ export default function About() {
             <p className="leading-relaxed text-sm" style={{ color: "var(--muted)" }}>
               Currently completing my{" "}
               <span style={{ color: "var(--text)" }}>BS in Computer Science</span> at COMSATS
-              University with a <span style={{ color: "var(--accent)" }}>4.0 CGPA</span>. I bring
-              hands-on experience from{" "}
-              <span style={{ color: "var(--text)" }}>Deep Cognitive Solutions</span> and a
-              self-built SaaS product{" "}
-              <span style={{ color: "var(--text)" }}>Ace MRCP with Sami</span>.
+              University Islamabad, Sahiwal Campus. Recent roles include{" "}
+              <span style={{ color: "var(--text)" }}>Full Stack Engineer at SSI</span>,{" "}
+              <span style={{ color: "var(--text)" }}>AI/ML Engineer at Deep Cognitive Solutions</span>
+              , and shipping products such as{" "}
+              <span style={{ color: "var(--text)" }}>Medora Hub</span> and{" "}
+              <span style={{ color: "var(--accent)" }}>ServiceOps AI</span>.
             </p>
           </motion.div>
 

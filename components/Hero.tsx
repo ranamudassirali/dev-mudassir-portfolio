@@ -77,11 +77,10 @@ export default function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, delay: 0.32 }}
-          className="text-base md:text-lg leading-relaxed max-w-xl mx-auto mb-10"
+          className="text-base md:text-lg leading-relaxed max-w-2xl mx-auto mb-10"
           style={{ color: "var(--muted)" }}
         >
-          I build production-grade AI systems — RAG pipelines, agentic workflows,
-          and full-stack SaaS products that ship to real users.
+          {personal.about}
         </motion.p>
 
         {/* Social icons */}

@@ -2,24 +2,26 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Rana Mudassir Ali — AI/ML Engineer",
+  title: "Rana Mudassir Ali — Software Engineer",
   description:
-    "Portfolio of Rana Mudassir Ali — AI/ML Engineer specializing in RAG pipelines, LLMOps, and full-stack development.",
+    "Software Engineer specializing in full-stack development, AI/ML, and agentic AI — enterprise apps, SaaS, RAG pipelines, .NET, Angular, Next.js, and Python.",
   keywords: [
-    "AI/ML Engineer",
+    "Software Engineer",
+    "Full-Stack Developer",
+    "AI/ML",
+    "Agentic AI",
     "RAG",
-    "LangChain",
-    "LangGraph",
+    ".NET",
+    "Angular",
     "Next.js",
-    "Full-Stack",
     "Portfolio",
     "Rana Mudassir Ali",
   ],
   authors: [{ name: "Rana Mudassir Ali" }],
   openGraph: {
-    title: "Rana Mudassir Ali — AI/ML Engineer",
+    title: "Rana Mudassir Ali — Software Engineer",
     description:
-      "Portfolio of Rana Mudassir Ali — AI/ML Engineer specializing in RAG pipelines, LLMOps, and full-stack development.",
+      "Software Engineer specializing in full-stack development, AI/ML, and agentic AI — enterprise apps, SaaS, RAG pipelines, .NET, Angular, Next.js, and Python.",
     type: "website",
   },
 };

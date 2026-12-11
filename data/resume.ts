@@ -1,20 +1,20 @@
 export const personal = {
   name: "Rana Mudassir Ali",
-  title: "AI/ML Engineer",
+  title: "Software Engineer",
   location: "Johar Town, Lahore, Pakistan",
   email: "ranamudassirali9@gmail.com",
   phone: "+92 342 4286880",
   github: "https://github.com/ranamudassirali",
   linkedin: "https://linkedin.com/in/ranamudassirali",
   portfolio: "#",
-  resumePdf: "/Rana_Mudassir_Ali_Resume.pdf",
+  resumePdf: "/Mudassir_Ali_Resume.pdf",
   about:
-    "AI/ML Engineer with a strong foundation in AI/ML, RAG pipelines, and full-stack development. Experienced in designing and deploying production-grade AI systems — from intelligent agents and semantic search pipelines to SaaS platforms — with a focus on clean architecture, measurable outcomes, and real-world impact. Passionate about building AI-driven solutions that solve meaningful problems.",
+    "Software Engineer specializing in Full-Stack Development, AI/ML, and Agentic AI, with experience building enterprise applications, SaaS products, RAG pipelines, and intelligent automation systems. Proficient in .NET, Angular, Next.js, React, Python, and cloud technologies. Double Gold Medalist with a 4.0/4.0 CGPA and hackathon-winning experience, passionate about building scalable, secure, and AI-powered software solutions that deliver measurable business value.",
   typewriterStrings: [
-    "AI/ML Engineer",
-    "RAG Pipeline Specialist",
+    "Software Engineer",
     "Full-Stack Developer",
-    "LLMOps Practitioner",
+    "AI/ML Engineer",
+    "Agentic AI Builder",
   ],
 };
 
@@ -98,6 +98,70 @@ export type ProjectItem = {
 };
 
 export const projects: ProjectItem[] = [
+  {
+    title: "ServiceOps AI",
+    subtitle: "SSI Agent-A-Thon 2026",
+    description:
+      "Agentic operations command center for US field service SMBs (HVAC)",
+    bullets: [
+      "Multi-agent booking and dispatch recovery workflows with human approval gates, deterministic pricing/slot tools, and transactional Supabase RPC commits.",
+      "Mission Control observability (agent steps, tool evidence, mock vs live LiteLLM), Phase 7 security controls, and global LLM budget ledger on Vercel.",
+    ],
+    tools: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "Zod",
+      "LiteLLM",
+      "OpenAI SDK",
+      "Tailwind CSS",
+      "Vitest",
+      "Vercel",
+    ],
+    category: "ai-ml",
+    links: [
+      { label: "Live", href: "https://service-ops-ai.vercel.app/" },
+      { label: "GitHub", href: "https://github.com/ranamudassirali/ServiceOps-AI" },
+    ],
+  },
+  {
+    title: "Medora Hub",
+    subtitle: "Medical Exam Prep SaaS",
+    description: "Full-stack exam prep platform for MRCP, USMLE, PLAB, and more",
+    bullets: [
+      "QBank (MCQs), HLS video lectures, watermarked books library, notes, mentorship, and per-exam progress tracking behind Auth.js + Cloudflare Turnstile.",
+      "Turso (libSQL) data layer with R2/B2 asset delivery, signed video tokens via Cloudflare Worker, and Turso-aware query patterns for production cost control.",
+    ],
+    tools: [
+      "Next.js",
+      "TypeScript",
+      "Turso",
+      "Auth.js",
+      "Cloudflare R2",
+      "Backblaze B2",
+      "HLS.js",
+      "PDF.js",
+      "Resend",
+    ],
+    category: "fullstack",
+    links: [
+      { label: "GitHub", href: "https://github.com/ranamudassirali/MedoraHub" },
+    ],
+  },
+  {
+    title: "WA Ad Bot",
+    subtitle: "WhatsApp Automation",
+    description: "WhatsApp ad bot with local web dashboard",
+    bullets: [
+      "Baileys-powered bot on a dedicated number: gradual group joins from link lists and broadcast of image/caption ads from a private source group or channel.",
+      "Built-in safety limits (daily caps, active hours, random delays, auto-block on failures) and a browser dashboard for QR link, status, and queue control.",
+    ],
+    tools: ["Node.js", "Baileys", "Vanilla JS", "HTML", "Pino", "QRCode"],
+    category: "fullstack",
+    links: [
+      { label: "GitHub", href: "https://github.com/ranamudassirali/wa-ad-bot" },
+    ],
+  },
   {
     title: "Corinna AI",
     subtitle: "Final Year Project",
@@ -192,6 +256,7 @@ export const projects: ProjectItem[] = [
     category: "fullstack",
     links: [
       { label: "Live", href: "https://acemrcpwithsami.com/" },
+      { label: "GitHub", href: "https://github.com/ranamudassirali/acemrcp" },
     ],
   },
   {
@@ -231,7 +296,7 @@ export type SkillCategory = {
 export const skillCategories: SkillCategory[] = [
   {
     title: "Languages",
-    skills: ["Python", "JavaScript", "TypeScript", "Kotlin", "C++"],
+    skills: ["Python", "JavaScript", "Kotlin", "C++", "C#"],
   },
   {
     title: "AI/ML & RAG",
@@ -243,13 +308,11 @@ export const skillCategories: SkillCategory[] = [
       "pgvector",
       "BM25",
       "Qwen3-Embedding",
-      "Qwen3-Reranker",
       "Ollama",
       "Scikit-learn",
       "TensorFlow",
       "NumPy",
       "Pandas",
-      "BERTScore",
       "datasketch",
     ],
   },
@@ -266,16 +329,33 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    title: "Frameworks & Libraries",
-    skills: ["Next.js", "React.js", "Node.js", "Express.js"],
+    title: "Frontend",
+    skills: ["Next.js", "React.js", "AngularJS"],
+  },
+  {
+    title: "Backend & APIs",
+    skills: ["Node.js", "Express.js", "ASP.NET Core", "FastAPI", "REST APIs"],
   },
   {
     title: "Databases",
-    skills: ["Supabase", "PostgreSQL", "pgvector", "SQL", "Firebase"],
+    skills: ["Supabase", "PostgreSQL", "pgvector", "SQL"],
+  },
+  {
+    title: "Version Control",
+    skills: [
+      "Git",
+      "GitHub",
+      "GitHub Projects",
+      "GitHub Actions (CI/CD)",
+    ],
   },
   {
     title: "Tools",
-    skills: ["Git", "GitHub", "Power BI", "n8n", "Docker", "FFmpeg", "OpenCV"],
+    skills: ["Power BI", "n8n", "Docker", "FFmpeg", "OpenCV"],
+  },
+  {
+    title: "Agile Methodologies & Cloud",
+    skills: ["Agile", "Scrum", "GitHub Actions", "AWS", "Azure"],
   },
 ];
 
@@ -329,11 +409,11 @@ export const certifications: Certification[] = [
     issuer: "Pluralsight",
   },
   { title: "Models and Parameters for Developers", issuer: "Pluralsight" },
+  { title: "Agentic AI for Developers", issuer: "Pluralsight" },
   {
     title: "Vector Databases and Embeddings for Developers",
     issuer: "Pluralsight",
   },
-  { title: "Agentic AI for Developers", issuer: "Pluralsight" },
   {
     title: "Prompt Engineering for Improved Performance",
     issuer: "Pluralsight",
@@ -343,4 +423,6 @@ export const certifications: Certification[] = [
     title: "Token Management and Memory in Claude Code",
     issuer: "Pluralsight",
   },
+  { title: "C# Design Patterns", issuer: "Pluralsight" },
+  { title: "C# 14 Foundations", issuer: "Pluralsight" },
 ];
